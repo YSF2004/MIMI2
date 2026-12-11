@@ -35,15 +35,16 @@
 .hero h1 { color: transparent; font-size: 0; line-height: 0; margin-bottom: 1.7rem; max-width: 10ch; }
 .hero h1::after {
   color: var(--paper);
-  content: "Make your evening feel like yours.\A Start with dinner.";
-  font: 700 clamp(3.7rem, 7.2vw, 7rem)/.9 var(--font-display);
+  content: "Make\A your\A evening\A yours.";
+  font: 700 clamp(4.6rem, 9vw, 8.8rem)/.74 var(--font-display);
   letter-spacing: -.078em;
   white-space: pre-line;
 }
 .hero h1::first-line { color: var(--paper); }
 .hero h1::after { text-wrap: balance; }
-.hero h1::after { text-decoration: underline; text-decoration-color: var(--coral); text-decoration-thickness: .11em; text-underline-offset: .13em; }
-.hero p { max-width: 29rem; }
+.hero h1::after { text-decoration: underline; text-decoration-color: var(--coral); text-decoration-thickness: .085em; text-underline-offset: .17em; }
+.hero p { display: none; }
+.hero .actions { margin-top: 3rem; }
 .hero figure { isolation: isolate; }
 .hero figure::before {
   background: var(--coral);
