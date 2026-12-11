@@ -64,3 +64,25 @@
   .hero h1::after { font-size: clamp(3.5rem, 15vw, 4.8rem); }
   .hero figure::before { left: -1rem; }
 }
+
+/* Temporary resilient fallback while the additional Figma exports are uploaded. */
+img[src*="mimi-dish-screen"],
+img[src*="mimi-list-screen"],
+img[src*="mimi-cook-screen"],
+img[src*="mimi-browse-screen"],
+img[src*="mimi-live-activity"] { display: none; }
+.stage:has(img[src*="mimi-dish-screen"]),
+.stage:has(img[src*="mimi-list-screen"]),
+.stage:has(img[src*="mimi-cook-screen"]),
+.stage:has(img[src*="mimi-browse-screen"]) {
+  background-image: url("assets/mimi-pick-screen.png");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: contain;
+}
+.live figure:has(img[src*="mimi-live-activity"]) {
+  background: var(--ink) url("assets/mimi-pick-screen.png") center / contain no-repeat;
+  border-radius: 1.4rem;
+  min-height: 32rem;
+  width: min(100%, 25rem);
+}
