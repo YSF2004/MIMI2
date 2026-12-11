@@ -34,6 +34,7 @@ Mimi is an iOS app that has not launched yet. MIMI2 is its public landing page. 
 ## Brand Commitments
 
 - The name is Mimi. Its lowercase wordmark has tomato-red i-dots and a basil leaf.
+- The landing page must use the same custom vector wordmark as the iOS app, not a separately typeset approximation.
 - Preserve Mimi's tomato, espresso, yolk, basil, and cream color family.
 - Use a warm, plain, factual voice. Avoid hype and unsupported promises.
 
