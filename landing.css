@@ -93,44 +93,15 @@ a:focus-visible {
 
 .wordmark {
   display: inline-flex;
-  align-items: flex-start;
-  gap: 1px;
-  position: relative;
-  color: var(--cream);
+  align-items: center;
   text-decoration: none;
   white-space: nowrap;
 }
 
-.wordmark__text {
-  font-family: var(--display);
-  font-size: 2.35rem;
-  font-weight: 800;
-  letter-spacing: -.075em;
-  line-height: .8;
-}
-
-.wordmark__i {
-  display: inline-block;
-  position: relative;
-  padding-top: .13em;
-}
-
-.wordmark__i::before {
-  position: absolute;
-  top: -.005em;
-  left: .28em;
-  width: .105em;
-  height: .105em;
-  border-radius: 50%;
-  background: var(--tomato);
-  content: "";
-}
-
-.wordmark__leaf {
-  width: 15px;
-  margin: -5px 0 0 -3px;
-  color: var(--basil);
-  transform: rotate(12deg);
+.wordmark__image {
+  display: block;
+  width: 90px;
+  height: auto;
 }
 
 .site-nav {
@@ -894,12 +865,8 @@ figure {
   color: var(--cream);
 }
 
-.wordmark--footer .wordmark__text {
-  font-size: 1.9rem;
-}
-
-.wordmark--footer .wordmark__leaf {
-  width: 12px;
+.wordmark--footer .wordmark__image {
+  width: 72px;
 }
 
 .site-footer p {
@@ -1051,10 +1018,6 @@ figure {
 
   .site-header {
     min-height: 96px;
-  }
-
-  .wordmark__text {
-    font-size: 2.05rem;
   }
 
   .site-nav {

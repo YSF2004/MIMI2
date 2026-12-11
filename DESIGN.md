@@ -27,10 +27,11 @@ Use the saturated palette in broad, intentional fields. Keep body text on espres
 - **DM Sans** carries body copy, navigation, and actions.
 - **IBM Plex Mono** carries short status labels and wayfinding details, not body copy.
 - System sans and condensed fallbacks keep the page readable if external font loading fails.
+- The header and footer use the iOS app's custom vector wordmark: Fraunces-shaped letters, tomato dots, and a basil leaf.
 
 ## Composition and components
 
-- The header pairs the Mimi wordmark and tomato dots/leaf with three direct section links and an always-visible “Not launched yet” status.
+- The header pairs the exact iOS-app Mimi wordmark with three direct section links and an always-visible “Not launched yet” status.
 - The hero uses a direct question, one concise explanation, an internal primary action, and a real meal image overlapped by an app prototype screen.
 - The “How it works” route is a horizontal, snap-aligned three-stop sequence. Its tomato, paper, and basil stops vary in width and treatment; it is not a repeated icon-card grid.
 - The ingredient-scan panel is a labeled concept preview. Copy says scanning is planned and not available in the current prototype.
