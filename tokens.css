@@ -14,4 +14,6 @@
   --font-body: "Inter", sans-serif;
   --radius: 1.25rem;
   --shadow: 0 1.5rem 3.5rem rgba(68, 49, 32, .14);
+  --espresso-line: #382a23;
+  --ease-out: cubic-bezier(.2, .8, .2, 1);
 }
