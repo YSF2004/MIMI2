@@ -1,11 +1,15 @@
 # Mimi landing page
 
-A single-file responsive landing page for Mimi, a calm meal-planning and grocery-list companion.
+A responsive static landing page for Mimi, an iOS meal-discovery app in development. It explains the meal-decision problem, shows the current app prototype, and distinguishes regional price estimates from the planned ingredient-scanning feature.
 
 ## Preview
 
-Open `index.html` in any modern browser. No build step or dependencies are required.
+Open `index.html` in a modern browser. There is no build step, backend, or form submission. The page uses local image assets and Google Fonts.
 
-## Design direction
+## Page structure
 
-Warm food photography, coral-and-basil accents, and editorial typography reflect a gentle, meal-first product experience. The page is responsive from 320px upward and includes keyboard focus states.
+- `index.html` contains the accessible page content and working section links.
+- `landing.css` defines the landing page’s night-market board and stamped-ticket visual system, responsive layout, focus states, and reduced-motion behavior.
+- `PRODUCT.md` records confirmed product facts. `DESIGN.md` documents the visual system.
+
+Ingredient scanning is labelled as planned because it is not implemented in the public iOS source. Prices are described as U.S. regional estimates, not live store quotes.
