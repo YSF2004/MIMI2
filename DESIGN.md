@@ -37,7 +37,7 @@ Use the saturated palette in broad, intentional fields. Keep body text on espres
 - The ingredient-scan panel is a labeled concept preview. Copy says scanning is planned and not available in the current prototype.
 - Browse and grocery-list screenshots demonstrate current product screens inside iPhone frames; captions label them as examples.
 - The price section explains the U.S. region, source/date labeling, fallbacks, and estimate status. It does not show invented prices or imply live checkout data.
-- The closing action leads to the public iOS project. There is no app-store download action, signup, or waitlist.
+- The closing action returns visitors to meal ideas. There are no external project links, app-store download action, signup, or waitlist.
 
 ## Responsive behavior
 
