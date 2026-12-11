@@ -17,3 +17,49 @@
   --espresso-line: #382a23;
   --ease-out: cubic-bezier(.2, .8, .2, 1);
 }
+
+/* Mimi opening: declarative, food-first, and intentionally spare. */
+.hero { position: relative; }
+.hero > div::before {
+  color: var(--sun);
+  content: "Mimi for iPhone";
+  display: block;
+  font-family: var(--font-body);
+  font-size: .72rem;
+  font-weight: 700;
+  letter-spacing: .13em;
+  margin-bottom: 1rem;
+  text-transform: uppercase;
+}
+.hero .eyebrow { display: none; }
+.hero h1 { color: transparent; font-size: 0; line-height: 0; margin-bottom: 1.7rem; max-width: 10ch; }
+.hero h1::after {
+  color: var(--paper);
+  content: "Make your evening feel like yours.\A Start with dinner.";
+  font: 700 clamp(3.7rem, 7.2vw, 7rem)/.9 var(--font-display);
+  letter-spacing: -.078em;
+  white-space: pre-line;
+}
+.hero h1::first-line { color: var(--paper); }
+.hero h1::after { text-wrap: balance; }
+.hero h1::after { text-decoration: underline; text-decoration-color: var(--coral); text-decoration-thickness: .11em; text-underline-offset: .13em; }
+.hero p { max-width: 29rem; }
+.hero figure { isolation: isolate; }
+.hero figure::before {
+  background: var(--coral);
+  border-radius: 999px;
+  color: var(--white);
+  content: "Tonight’s pick";
+  font-size: .76rem;
+  font-weight: 700;
+  left: -2.2rem;
+  padding: .55rem .8rem;
+  position: absolute;
+  top: 18%;
+  transform: rotate(-5deg);
+  z-index: 2;
+}
+@media (max-width: 760px) {
+  .hero h1::after { font-size: clamp(3.5rem, 15vw, 4.8rem); }
+  .hero figure::before { left: -1rem; }
+}
