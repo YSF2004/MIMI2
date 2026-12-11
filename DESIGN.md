@@ -35,7 +35,7 @@ Use the saturated palette in broad, intentional fields. Keep body text on espres
 - The hero uses a direct question, one concise explanation, an internal primary action, and a real meal image overlapped by an iPhone app mockup.
 - The “How it works” route is a horizontal, snap-aligned three-stop sequence. Its tomato, paper, and basil stops vary in width and treatment; it is not a repeated icon-card grid.
 - The ingredient-scan panel is a labeled concept preview. Copy says scanning is planned and not available in the current prototype.
-- Browse and grocery-list screenshots demonstrate current product screens. Captions label them as examples.
+- Browse and grocery-list screenshots demonstrate current product screens inside iPhone frames; captions label them as examples.
 - The price section explains the U.S. region, source/date labeling, fallbacks, and estimate status. It does not show invented prices or imply live checkout data.
 - The closing action leads to the public iOS project. There is no app-store download action, signup, or waitlist.
 
