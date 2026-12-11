@@ -380,6 +380,7 @@ figure {
   text-align: center;
   text-transform: uppercase;
   transform: rotate(-7deg);
+  animation: stamp-place .45s var(--ease) .45s both;
 }
 
 .how {
@@ -932,6 +933,16 @@ figure {
   }
 }
 
+@keyframes stamp-place {
+  from {
+    transform: translateY(-18px) rotate(-12deg) scale(1.03);
+  }
+
+  to {
+    transform: translateY(0) rotate(-7deg) scale(1);
+  }
+}
+
 @media (max-width: 900px) {
   :root {
     --page: min(100% - 48px, 720px);
@@ -1326,6 +1337,7 @@ figure {
     scroll-behavior: auto !important;
     animation-duration: .01ms !important;
     animation-iteration-count: 1 !important;
+    animation-delay: 0ms !important;
     transition-duration: .01ms !important;
   }
 }

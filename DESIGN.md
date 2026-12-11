@@ -48,7 +48,7 @@ Use the saturated palette in broad, intentional fields. Keep body text on espres
 
 ## Motion
 
-The overlapping app screen enters once with a short clip-and-rise reveal. No content depends on animation; `prefers-reduced-motion` removes authored motion and smooth scrolling.
+The iPhone screen rises into the hero, then the yolk ticket stamp settles onto the meal image. This one-time sequence ties the meal decision to the night-market direction. No content depends on motion; `prefers-reduced-motion` removes authored movement and smooth scrolling.
 
 ## Content truth
 
