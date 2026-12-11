@@ -1,0 +1,17 @@
+/* Mimi design tokens · derived from the supplied iOS prototype */
+:root {
+  --ink: #1f1511;
+  --paper: #fff4e6;
+  --paper-soft: #f1dfca;
+  --coral: #c8381f;
+  --coral-dark: #9f2b19;
+  --basil: #c2ac9e;
+  --sun: #f7b538;
+  --line: #d8c2ac;
+  --muted: #765f51;
+  --white: #fffaf2;
+  --font-display: "Source Serif 4", serif;
+  --font-body: "Inter", sans-serif;
+  --radius: 1.25rem;
+  --shadow: 0 1.5rem 3.5rem rgba(68, 49, 32, .14);
+}
