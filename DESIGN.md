@@ -31,8 +31,8 @@ Use the saturated palette in broad, intentional fields. Keep body text on espres
 
 ## Composition and components
 
-- The header pairs the exact iOS-app Mimi wordmark with three direct section links and an always-visible “Not launched yet” status.
-- The hero uses a direct question, one concise explanation, an internal primary action, and a real meal image overlapped by an app prototype screen.
+- The header pairs the exact iOS-app Mimi wordmark with three direct section links and a compact “iOS app” label.
+- The hero uses a direct question, one concise explanation, an internal primary action, and a real meal image overlapped by an iPhone app mockup.
 - The “How it works” route is a horizontal, snap-aligned three-stop sequence. Its tomato, paper, and basil stops vary in width and treatment; it is not a repeated icon-card grid.
 - The ingredient-scan panel is a labeled concept preview. Copy says scanning is planned and not available in the current prototype.
 - Browse and grocery-list screenshots demonstrate current product screens. Captions label them as examples.

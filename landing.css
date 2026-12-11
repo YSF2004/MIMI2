@@ -129,7 +129,7 @@ a:focus-visible {
   text-decoration: underline;
 }
 
-.launch-state {
+.platform-tag {
   display: inline-flex;
   align-items: center;
   gap: 9px;
@@ -140,7 +140,7 @@ a:focus-visible {
   text-transform: uppercase;
 }
 
-.launch-state span {
+.platform-tag span {
   width: 8px;
   height: 8px;
   border-radius: 50%;
@@ -924,7 +924,7 @@ figure {
     font-size: .74rem;
   }
 
-  .launch-state {
+  .platform-tag {
     margin-left: auto;
     font-size: .6rem;
   }
@@ -1024,7 +1024,7 @@ figure {
     gap: 21px;
   }
 
-  .launch-state {
+  .platform-tag {
     font-size: .55rem;
   }
 

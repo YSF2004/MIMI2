@@ -20,7 +20,7 @@ Mimi connects meal discovery with the practical next steps: finding a dish, seei
 
 ## Operating Context
 
-Mimi is an iOS app that has not launched yet. MIMI2 is its public landing page. The visitor should understand the meal-decision problem, see how Mimi helps, and know the app is not yet available.
+Mimi is an iOS app that has not launched yet. MIMI2 is its public landing page. The visitor should understand the meal-decision problem and identify Mimi as an iOS app. The page should omit an explicit “Not launched yet” label and must not imply that a download is available.
 
 ## Capabilities and Constraints
 
